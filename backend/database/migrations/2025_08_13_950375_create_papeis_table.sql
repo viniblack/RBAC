@@ -1,0 +1,6 @@
+CREATE TABLE `roles` (
+  `id` INTEGER PRIMARY KEY AUTO_INCREMENT,
+  `role_name` VARCHAR(50),
+  `created_at` TIMESTAMP DEFAULT (CURRENT_TIMESTAMP),
+  `updated_at` TIMESTAMP
+);

@@ -1,0 +1,1 @@
+ALTER TABLE `roles` MODIFY COLUMN `role_name` ENUM ('admin', 'operator', 'viewer') NOT NULL;
